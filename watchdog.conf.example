@@ -1,0 +1,46 @@
+# openclaw-watchdog configuration
+# Copy this file to watchdog.conf and fill in your values.
+# Alternatively, set WATCHDOG_CONF to point to a config file elsewhere.
+
+# --- Required ---
+
+# Path to the OpenClaw CLI binary
+OPENCLAW_BIN="$HOME/.npm-global/bin/openclaw"
+
+# Path to the Claude Code CLI binary (or any compatible AI coding agent)
+CLAUDE_BIN="$HOME/.local/bin/claude"
+
+# --- Discord notifications (optional, remove to disable) ---
+
+# Discord webhook URL for notifications
+# Create one in: Server Settings → Integrations → Webhooks → New Webhook
+DISCORD_WEBHOOK=""
+
+# --- Optional (defaults shown) ---
+
+# Process name to check for
+# OPENCLAW_PROCESS="openclaw-gateway"
+
+# Port the gateway listens on
+# OPENCLAW_PORT="18789"
+
+# Systemd service name
+# OPENCLAW_SERVICE="openclaw-gateway.service"
+
+# Where to store watchdog logs
+# LOGDIR="$HOME/technician/logs"
+
+# Lockfile path (prevents concurrent watchdog runs)
+# LOCKFILE="/tmp/openclaw-watchdog.lock"
+
+# Delete logs older than this many days
+# MAX_LOG_AGE_DAYS="30"
+
+# Minimum free disk space in KB before alerting (default: 1GB)
+# MIN_DISK_KB="1048576"
+
+# Minimum available memory in MB before alerting
+# MIN_MEMORY_MB="200"
+
+# How many chars of agent output to include in Discord notifications
+# AGENT_SUMMARY_CHARS="500"
